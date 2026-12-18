@@ -10,3 +10,7 @@ A running log for the Brief 02 reflection. One entry for every interview questio
 | 4 | 2026-12-17 | CRD interview: behaviour | What can people click to flip it? | The label, the switch and the gap between them, same as Checkbox | The label and the switch, not the gap | Leaving the gap out avoids accidental changes, since a switch acts instantly, and keeps that space free for other things like a link. |
 | 5 | 2026-12-17 | CRD review: accessibility | Who announces what while saving and after a failure? | The switch announces "Saving"; the consumer's failure message must be announced as well as shown | The switch announces failure too | A failure is never silent: the switch says how its own saving ended, with one standard line. |
 | 6 | 2026-12-17 | CRD review: content | What should the failure line say? | "Couldn't save" | "Couldn't save. [Label] is still [on or off]. Try again." | No reason given. |
+
+## How AI was used
+
+- 2026-12-17, concept: I was under the weather, so I used Figma AI to create the toggle instead of sketching it myself first. It shows the switch on in light mode and off in dark mode. The tick, spinner, states and label come from the CRD.

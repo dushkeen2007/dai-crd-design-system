@@ -1,18 +1,18 @@
 ---
 id: switch
 name: Switch
-version: 0.1.0
+version: 0.2.0
 format: 2
-lifecycle: requested
+lifecycle: active
 tier: core
 composition: basic
 category: forms
 status:
-  requirements: in_progress
-  design_specs: not_started
+  requirements: complete
+  design_specs: complete
   implementation: not_started
   docs_guidance: in_progress
-figma:
+figma: https://www.figma.com/design/9HJKnsULzjyRTOm21yKHbI/DAI-CRD-Design-System?node-id=2017-212
 docs_site:
 related_crds:
   dependency: []
@@ -176,6 +176,12 @@ which lives in another repo.
 
 | Property | Type | Default | Options | Description |
 |---|---|---|---|---|
+| value | Variant | off | off, on | |
+| state | Variant | default | default, hover, pressed, focus, disabled | Only disabled is a code prop; the rest are interaction states |
+| loading | Variant | false | false, true | Only with default and focus (S11, S12) |
+| label side | Variant | before | before, after | |
+| Show label | Boolean | true | | When off, code still needs an accessible name |
+| Label | Text | Switch label | | |
 
 ## Design decisions
 
@@ -197,6 +203,9 @@ which lives in another repo.
   the thumb and share its contrast. Those tokens' scopes widen to strokes, because icons are strokes.
 * 2026-12-17: S10: without it, a save that ends just after the delay flashes the spinner. The new
   value can show slightly late.
+* 2026-12-17: An off switch's thumb is a quiet grey, so off looks calmer than on.
+* 2026-12-17: Loading is its own property, like error on Checkbox, so it can combine with focus (S11).
+* 2026-12-17: The track is shorter than the concept, to fit the existing size scale.
 * 2026-12-17: S7, S10: the timings are starting points, to tune after testing. They sit here because
   Figma can't show them.
 * 2026-12-17: A5: a failure is never silent: the switch says how its own saving ended, with one
