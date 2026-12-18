@@ -15,7 +15,7 @@ Each tier aliases the one before it.
 |---|---|---|---|---|
 | **Primitives** | Primitives | Value | Raw values: colour ramps (brand ones too), alpha ramps, fonts and weights, spacing, sizes, radii, border widths | What it *is*: `color/violet/600`, `spacing/16`, `font/family/poppins` |
 | **Semantic** | Semantic | Light, Dark | What things are for: backgrounds, ink, borders, focus, fonts, and the spacing, size and radius scales | What it's *for*: `ink/base/error/default`, `spacing/md` |
-| **Component** | Component | Light, Dark | Detail that only one component, or one family of components, needs. Empty to start | The component set: `button/base/primary/hover/background` |
+| **Component** | Component | Light, Dark | Detail that only one component, or one family of components, needs. Starts with one set, `control` | The component set: `button/base/primary/hover/background` |
 
 - **Components and text styles bind Semantic or Component tokens. Never Primitives.** A binding
   straight to a primitive gets left behind when the system is restyled.

@@ -46,7 +46,9 @@ with it.
 
 ## Component tokens
 
-The Component collection starts empty. Naming and when to add one: `token_conventions`
+The Component collection holds one set, `control/base/*`: `unchecked` and `checked`, each with
+`default`, `hover`, `pressed` and `disabled`. The Checkbox uses it; other controls can share it.
+Naming and when to add one: `token_conventions`
 § Component names and § Adding a token.
 
 **Components bind `background/structure/*`, never `background/surface/*`.** Surface is the page
@@ -125,6 +127,16 @@ Each rule, and the question it raises for every new component.
   that stops partway round the curve.
 - **Icon and label rows centre on the cross axis.**
 - **Interactive targets are at least 24×24** (`docs/design/accessibility.md`).
+
+## About the designer
+
+- **Role and experience**: senior product designer, 20+ years. Comfortable with design systems;
+  newer to the terminal and git, so explain commands in plain language.
+- **Designs for**: web.
+- **First component**: Switch.
+- **How to challenge**: terse and direct. Expects to push back on recommendations, and may pause the
+  interview to dig into a question.
+- **Reflection log**: every recommendation not taken also goes in `docs/reflection-notes.md`.
 
 ---
 

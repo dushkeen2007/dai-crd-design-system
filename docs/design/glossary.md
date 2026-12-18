@@ -17,7 +17,7 @@ if that differs.
 
 | Term | Means | Also called |
 |---|---|---|
-| *Example (Acme):* Shelf | The horizontal scrolling row of cards on a home screen | `Carousel` in the code |
+| Toggle | An on/off control that takes effect straight away | `Switch` in this system |
 
 # Part 2 · Kit terms
 
